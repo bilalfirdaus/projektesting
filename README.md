@@ -4,3 +4,4 @@ nama kelompok
 - Bilal Firdaus
 - Nadya Kahila Zalfa
 - Yuan Kurnia
+Bilal jelek bau ketek
