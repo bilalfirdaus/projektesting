@@ -1,17 +1,50 @@
 {
-    "success": false,
-    "error": {
-        "code": "VAL_001",
-        "message": "Validation failed",
-        "details": {
-            "timestamp": "2026-12-23T07:58:05.218Z",
-            "hint": "Please check your request data and try again",
-            "context": {
-                "validationErrors": {
-                    "cityId": "cityId must be a UUID, cityId must be a string"
-                }
-            }
+    "success": true,
+    "message": "Districts retrieved successfully",
+    "data": [
+        {
+            "id": "abadbcfa-bdbf-4c20-b491-1800d1bacffd",
+            "name": "Bangkunat"
+        },
+        {
+            "id": "d15adbf1-77d8-455c-a5a8-a800e61a96d3",
+            "name": "Ngaras"
+        },
+        {
+            "id": "c4db5ea8-c310-4487-89b6-9c348be470ec",
+            "name": "Pulaupisang"
+        },
+        {
+            "id": "b72dbf8a-3b04-449e-8460-c3f9b2a36540",
+            "name": "Pesisir Selatan"
+        },
+        {
+            "id": "73af5219-4a45-4bf1-8d6f-b3ab85cf2749",
+            "name": "Lemong"
+        },
+        {
+            "id": "cea0b83c-d387-47eb-bdc8-8079b5419836",
+            "name": "Pesisir Utara"
+        },
+        {
+            "id": "3234198e-967a-4631-a000-2175099eec84",
+            "name": "Krui Selatan"
+        },
+        {
+            "id": "b78a844f-075a-4550-abdc-0b45ab772ec4",
+            "name": "Ngambur"
+        },
+        {
+            "id": "b213f9c8-01ae-41cf-8166-9f89b0c12ff7",
+            "name": "Pesisir Tengah"
+        },
+        {
+            "id": "2f015115-042a-4bbc-992b-2463600b9225",
+            "name": "Karya Penggawa"
+        },
+        {
+            "id": "79bdad62-39d5-4bbc-b541-a4679fa0fb60",
+            "name": "Way Krui"
         }
-    },
-    "requestId": "78e97e3f-8cdb-4bfa-8b85-be7d26dab5e7"
+    ]
 }
