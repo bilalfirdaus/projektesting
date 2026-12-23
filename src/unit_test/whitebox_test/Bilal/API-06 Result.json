@@ -1,0 +1,17 @@
+{
+    "success": false,
+    "error": {
+        "code": "VAL_001",
+        "message": "Validation failed",
+        "details": {
+            "timestamp": "2026-12-23T07:51:10.391Z",
+            "hint": "Please check your request data and try again",
+            "context": {
+                "validationErrors": {
+                    "provinceId": "provinceId must be a UUID, provinceId must be a string"
+                }
+            }
+        }
+    },
+    "requestId": "a4f40245-3222-45b1-88a2-b813a1ea33c4"
+}
