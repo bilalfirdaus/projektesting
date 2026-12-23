@@ -1,17 +1,76 @@
 {
-    "success": false,
-    "error": {
-        "code": "VAL_001",
-        "message": "Validation failed",
-        "details": {
-            "timestamp": "2026-12-23T08:35:04.164Z",
-            "hint": "Please check your request data and try again",
-            "context": {
-                "validationErrors": {
-                    "districtId": "districtId must be a UUID, districtId must be a string"
-                }
-            }
+    "success": true,
+    "message": "Sub Districts retrieved successfully",
+    "data": [
+        {
+            "id": "4bc47161-3851-453c-a964-d489992ff53e",
+            "name": "Way Haru",
+            "postalCode": 34887
+        },
+        {
+            "id": "cac3feee-6f89-422d-a886-469c603983c2",
+            "name": "Suka Negeri",
+            "postalCode": 34887
+        },
+        {
+            "id": "eb7c868d-fd47-4816-ad12-805c3f17fd0f",
+            "name": "Tanjung Rejo",
+            "postalCode": 34887
+        },
+        {
+            "id": "b44fdbaf-61bf-49f4-be68-6818ef346c6e",
+            "name": "Bandar Dalam",
+            "postalCode": 34887
+        },
+        {
+            "id": "b628f4e3-46b1-4b0b-922e-6ae78d84628a",
+            "name": "Sumberejo",
+            "postalCode": 34887
+        },
+        {
+            "id": "c1c6b3bb-cf6f-44e3-8752-fa9a0266cefe",
+            "name": "Pemerihan",
+            "postalCode": 34887
+        },
+        {
+            "id": "1881bd50-1bd6-49a4-827f-5c4575c35b52",
+            "name": "Way Tias",
+            "postalCode": 34887
+        },
+        {
+            "id": "213abe77-0cbe-4046-8803-60c789ec9c6c",
+            "name": "Suka Marga",
+            "postalCode": 34887
+        },
+        {
+            "id": "298dbc38-dc72-4449-885e-5b6050a2f062",
+            "name": "Siring Gading",
+            "postalCode": 34887
+        },
+        {
+            "id": "e689edb0-1a13-436b-a9fe-5a948252661b",
+            "name": "Penyandingan",
+            "postalCode": 34887
+        },
+        {
+            "id": "ef224f44-f047-4e48-af0d-67776aa2c194",
+            "name": "Pagar Bukit",
+            "postalCode": 34887
+        },
+        {
+            "id": "fe457dd4-bf8c-4f01-b3e2-b2aa2e53c8e4",
+            "name": "Tanjung Kemala",
+            "postalCode": 34887
+        },
+        {
+            "id": "3320db4b-8387-4327-b102-8b545b49c1e9",
+            "name": "Pagar Bukit Induk",
+            "postalCode": 34887
+        },
+        {
+            "id": "18de6e27-015f-4414-acec-b86bc87ca5a1",
+            "name": "Kota Jawa",
+            "postalCode": 34887
         }
-    },
-    "requestId": "6bf561fd-0c0f-4e03-8438-30e22dd2c325"
+    ]
 }
