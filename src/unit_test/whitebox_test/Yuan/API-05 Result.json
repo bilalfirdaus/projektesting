@@ -1,0 +1,66 @@
+{
+    "success": true,
+    "message": "Cities retrieved successfully",
+    "data": [
+        {
+            "id": "d70c8ce9-978f-48b6-aeaf-8db05c364bf0",
+            "name": "Kabupaten Pesisir Barat"
+        },
+        {
+            "id": "5cced595-0b84-480d-a0e9-d2bec122341c",
+            "name": "Kabupaten Mesuji"
+        },
+        {
+            "id": "778973f7-a673-4fcf-8d1f-f59c781ce675",
+            "name": "Kabupaten Tanggamus"
+        },
+        {
+            "id": "63cce293-e962-4a64-ae27-0a8a284bdbf7",
+            "name": "Kabupaten Pesawaran"
+        },
+        {
+            "id": "a70cf0cd-f526-473f-b9a2-bce939512360",
+            "name": "Kota Bandar Lampung"
+        },
+        {
+            "id": "fe2ed922-103f-40e3-95e0-5c643225a033",
+            "name": "Kota Metro"
+        },
+        {
+            "id": "9364e9fe-f0fa-4320-a71c-1777884b6051",
+            "name": "Kabupaten Lampung Selatan"
+        },
+        {
+            "id": "1ae25b0c-6212-4bf7-8a0d-5637a8795d98",
+            "name": "Kabupaten Lampung Utara"
+        },
+        {
+            "id": "324cc0ac-09c1-46ee-9433-ae9910cf86f0",
+            "name": "Kabupaten Lampung Barat"
+        },
+        {
+            "id": "37d65731-54b8-40ac-ac58-49795b416ddd",
+            "name": "Kabupaten Pringsewu"
+        },
+        {
+            "id": "ca3bd517-51c0-404b-8a0a-1476ebde1193",
+            "name": "Kabupaten Tulang Bawang Barat"
+        },
+        {
+            "id": "0b488dad-eacb-49ef-a806-e7695a38a31f",
+            "name": "Kabupaten Lampung Tengah"
+        },
+        {
+            "id": "5ca4e36a-7e43-4f27-9ebe-2e37fef374ac",
+            "name": "Kabupaten Tulang Bawang"
+        },
+        {
+            "id": "7ccddeab-fd52-4596-97a2-5b719a13840e",
+            "name": "Kabupaten Lampung Timur"
+        },
+        {
+            "id": "257cf9c6-a1ec-4a3d-af19-a9f3c5450cb3",
+            "name": "Kabupaten Way Kanan"
+        }
+    ]
+}
