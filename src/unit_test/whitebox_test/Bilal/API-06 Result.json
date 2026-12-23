@@ -1,17 +1,98 @@
 {
-    "success": false,
-    "error": {
-        "code": "VAL_001",
-        "message": "Validation failed",
-        "details": {
-            "timestamp": "2026-12-23T07:51:10.391Z",
-            "hint": "Please check your request data and try again",
-            "context": {
-                "validationErrors": {
-                    "provinceId": "provinceId must be a UUID, provinceId must be a string"
-                }
-            }
+    "success": true,
+    "message": "Cities retrieved successfully",
+    "data": [
+        {
+            "id": "c9f44300-8398-43c2-b8df-bc119319e885",
+            "name": "Kabupaten Aceh Singkil"
+        },
+        {
+            "id": "e394b968-cc9d-45c2-b798-1ad6cdd0702a",
+            "name": "Kota Lhokseumawe"
+        },
+        {
+            "id": "5ebb1d5f-51cf-4bf3-be55-67ec7491b129",
+            "name": "Kabupaten Gayo Lues"
+        },
+        {
+            "id": "6dd15385-6612-4d5c-8aac-3a8bd9373c1a",
+            "name": "Kabupaten Aceh Jaya"
+        },
+        {
+            "id": "21187343-8265-48f5-8ade-35c029916222",
+            "name": "Kabupaten Nagan Raya"
+        },
+        {
+            "id": "a0207b7b-711e-4896-a4df-42e95c1d9970",
+            "name": "Kabupaten Bener Meriah"
+        },
+        {
+            "id": "aee575e8-de8d-4e61-b6b5-ca667e118bf3",
+            "name": "Kabupaten Aceh Tenggara"
+        },
+        {
+            "id": "0640c90c-d36a-4819-a697-a045f45b0d1d",
+            "name": "Kabupaten Aceh Tengah"
+        },
+        {
+            "id": "2a234430-79e6-48ca-ae79-78375f26d3e6",
+            "name": "Kabupaten Simeulue"
+        },
+        {
+            "id": "b9e611af-80e8-425e-81f6-527092ac6ffb",
+            "name": "Kabupaten Aceh Barat Daya"
+        },
+        {
+            "id": "ea70de02-8825-44e7-a515-bc47ad41ae3e",
+            "name": "Kota Sabang"
+        },
+        {
+            "id": "09133504-142f-4d2e-ac5b-d7396555af69",
+            "name": "Kota Banda Aceh"
+        },
+        {
+            "id": "521c52e1-e41e-457b-9515-65e6308ea5a5",
+            "name": "Kabupaten Aceh Barat"
+        },
+        {
+            "id": "85b4bb96-8472-42a4-844a-638765d062a1",
+            "name": "Kabupaten Aceh Besar"
+        },
+        {
+            "id": "3fbbd835-d619-40aa-b6d9-e1667fafedc9",
+            "name": "Kabupaten Aceh Tamiang"
+        },
+        {
+            "id": "f8503e26-b7c2-42e4-be11-12883e1593bb",
+            "name": "Kabupaten Aceh Selatan"
+        },
+        {
+            "id": "baf04935-19b2-49ac-9b58-64ff2d2cf6a7",
+            "name": "Kabupaten Pidie"
+        },
+        {
+            "id": "4761e13c-643f-4f5e-aeaa-8958809fb724",
+            "name": "Kabupaten Pidie Jaya"
+        },
+        {
+            "id": "40996330-2ec8-44c8-a007-29822867ce3e",
+            "name": "Kabupaten Aceh Timur"
+        },
+        {
+            "id": "f01b07a6-d95e-4a2f-a440-ddc297052d43",
+            "name": "Kabupaten Aceh Utara"
+        },
+        {
+            "id": "b9436180-779f-4993-a1d6-300b37161b31",
+            "name": "Kota Langsa"
+        },
+        {
+            "id": "9037ee4a-9c8f-445b-bdb1-6ea8c83f841c",
+            "name": "Kota Subulussalam"
+        },
+        {
+            "id": "1a24a3f1-0fb0-4baf-9982-e0f151697afe",
+            "name": "Kabupaten Bireuen"
         }
-    },
-    "requestId": "a4f40245-3222-45b1-88a2-b813a1ea33c4"
+    ]
 }
