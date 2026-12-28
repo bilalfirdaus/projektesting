@@ -1,0 +1,2 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_18.py
+UI-18 STATUS: PASS | url=https://toco.id/login | validation_msg=True | red_outline=False | disabled_before=False
