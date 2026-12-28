@@ -1,0 +1,6 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_19.py
+[Run 1] 2.30s | <= 5s: True
+[Run 2] 1.74s | <= 5s: True
+[Run 3] 2.12s | <= 5s: True
+
+UI-19 STATUS: PASS | runs=[2.3, 1.74, 2.12]
