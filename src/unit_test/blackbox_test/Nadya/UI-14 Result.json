@@ -1,0 +1,2 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_14.py
+UI-14: PASS -> url=https://toco.id/store/sahabat-muslimah | store_text='Sahabat Muslimah Kota Cimahi 165 Ikuti Cari hijab? Di Toco Sahabat Muslimah aja!' | slug=sahabat-muslimah | name_matches=True | img={'loaded': 5, 'ready': True, 'total': 5}
