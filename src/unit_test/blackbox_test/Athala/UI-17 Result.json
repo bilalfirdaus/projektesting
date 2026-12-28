@@ -1,0 +1,5 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_17.py
+[1] baru_only | baru_clicked=True | passed=True
+[2] baru_and_price | baru_clicked=True | price_applied=True | total_cards=45 | out_of_range=[20000, 24500, 28500, 41500, 5000] | passed=False
+
+UI-17 (mesin) STATUS: FAIL
