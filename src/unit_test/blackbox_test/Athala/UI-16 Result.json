@@ -1,0 +1,2 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_16.py
+{'id': 'UI-16', 'clicked_blur': True, 'redirected_to_login': True, 'persisted_after_reload': False, 'persisted_after_new_search': False, 'status': 'FAIL', 'actual': "On the 'sepatu' results page (not logged in), clicking 'Blur Gambar' redirects to the login page ('Halo, Selamat Datang!' / 'Hello, Welcome!')."}
