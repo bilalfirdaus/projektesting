@@ -1,1 +1,17 @@
-ERROR: URL tidak ada/kosong di collection Postman
+{
+    "success": false,
+    "error": {
+        "code": "VAL_001",
+        "message": "Validation failed",
+        "details": {
+            "timestamp": "2026-12-28T15:15:48.639Z",
+            "hint": "Please check your request data and try again",
+            "context": {
+                "validationErrors": {
+                    "q": "Search query must be at least 2 characters long"
+                }
+            }
+        }
+    },
+    "requestId": "ac46710d-853b-4366-bdbf-795f94b02f93"
+}
