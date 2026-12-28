@@ -1,0 +1,2 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_15.py
+UI-15: PASS -> url=https://toco.id/faq | img={'loaded': 7, 'ready': True, 'total': 7} | question='Semua Kategori' | before={'ariaExpanded': None, 'bodyTextLen': 53961, 'dataState': None, 'found': True, 'height': 44} | after_open={'ariaExpanded': None, 'bodyTextLen': 58582, 'dataState': None, 'found': True, 'height': 44} (changed=True) | after_close={'ariaExpanded': None, 'bodyTextLen': 53961, 'dataState': None, 'found': True, 'height': 44} (changed=True)
