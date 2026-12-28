@@ -1,0 +1,6 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_02.py
+UI-02: FAIL -> [qqqjjj987] muncul 45 tautan /listing/ tanpa pesan kosong
+Traceback (most recent call last):
+  File "C:\Users\Yuan\Documents\testing-toco\cases\tc_02.py", line 57, in <module>
+    raise AssertionError("; ".join(failures))
+AssertionError: [qqqjjj987] muncul 45 tautan /listing/ tanpa pesan kosong
