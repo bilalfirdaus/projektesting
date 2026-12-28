@@ -1,1 +1,39 @@
-ERROR: URL tidak ada/kosong di collection Postman
+{
+    "success": false,
+    "error": {
+        "code": "VAL_001",
+        "message": "Validation failed",
+        "details": {
+            "timestamp": "2026-12-28T15:20:11.798Z",
+            "hint": "Please check your request data and try again",
+            "context": {
+                "validationErrors": {
+                    "page": "page must not be less than 1"
+                }
+            }
+        }
+    },
+    "requestId": "67074b4d-2e22-4039-ae43-31d4f43ffcc2"
+}
+
+
+
+||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+{
+    "success": false,
+    "error": {
+        "code": "VAL_001",
+        "message": "Validation failed",
+        "details": {
+            "timestamp": "2026-12-28T15:21:10.565Z",
+            "hint": "Please check your request data and try again",
+            "context": {
+                "validationErrors": {
+                    "limit": "limit must not be less than 1"
+                }
+            }
+        }
+    },
+    "requestId": "2d03ac45-4c49-4354-a598-068864e1cdb2"
+}
