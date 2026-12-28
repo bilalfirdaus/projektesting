@@ -1,0 +1,15 @@
+{
+  "success": false,
+  "error": {
+    "code": "AUTH_011",
+    "message": "Partner ID not registered",
+    "details": {
+      "timestamp": "2026-12-28T14:56:00.127Z",
+      "hint": "Partner not found",
+      "context": {
+        "partnerClientId": "dummy-partner-id"
+      }
+    }
+  },
+  "requestId": "8c6ff9dc-2d09-4fdc-bb43-4493b1f8553c"
+}

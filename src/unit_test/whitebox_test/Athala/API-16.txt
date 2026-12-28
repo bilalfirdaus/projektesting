@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "message": "Brands retrieved successfully",
+  "data": [
+    {
+      "id": "43f98848-0cc9-4286-b30e-c2516cc064ac",
+      "name": "Samsung"
+    },
+    {
+      "id": "0b9889ed-e129-4ba1-a5c1-9fce5212ec25",
+      "name": "Supreme"
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 5,
+    "total": 2,
+    "totalPages": 1
+  }
+}

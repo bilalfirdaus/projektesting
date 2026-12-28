@@ -1,0 +1,15 @@
+{
+  "success": false,
+  "error": {
+    "code": "AUTH_001",
+    "message": "Missing required headers",
+    "details": {
+      "timestamp": "2026-12-28T14:56:00.137Z",
+      "hint": "Missing required header: x-partner-client-id",
+      "context": {
+        "missingHeader": "x-partner-client-id"
+      }
+    }
+  },
+  "requestId": "459bc04c-ec34-4905-97c5-f9e10565bfa9"
+}

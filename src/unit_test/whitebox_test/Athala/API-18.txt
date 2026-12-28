@@ -1,0 +1,17 @@
+{
+  "success": false,
+  "error": {
+    "code": "AUTH_003",
+    "message": "Expired or invalid timestamp",
+    "details": {
+      "timestamp": "2026-12-28T14:56:00.111Z",
+      "hint": "Request timestamp must be within 300 seconds",
+      "context": {
+        "providedTimestamp": 1758100350458,
+        "currentTime": 1798469760111,
+        "ageSeconds": 40369409
+      }
+    }
+  },
+  "requestId": "bda6c90a-1df8-4e72-b150-51cc6dbcbade"
+}
