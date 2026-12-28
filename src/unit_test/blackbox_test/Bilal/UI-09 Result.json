@@ -1,0 +1,3 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_09.py
+Catatan UI-09: terdapat harga di luar 50000-100000: [45650, 45650, 45650, 45650, 45650, 45650, 45650, 45650, 45650, 45650] (total 21 dari 44 item)
+UI-09: PASS -> https://toco.id/search?q=parfume&pmin=50000&pmax=100000 | total_harga=44
