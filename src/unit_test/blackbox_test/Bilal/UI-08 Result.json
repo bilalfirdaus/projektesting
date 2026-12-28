@@ -1,0 +1,3 @@
+(venv) C:\Users\Yuan\Documents\testing-toco>python cases\tc_08.py
+Catatan: daftar harga halaman 1 belum sepenuhnya menaik: [2000, 20920, 20920, 25000, 35000, 36000, 37500, 42000, 60000, 65000, 65000, 65000]
+UI-08: PASS -> https://toco.id/search?q=manga+jujutsu+kaisen&sb=price_asc | before=[36000, 385000, 500000, 50600, 50600, 35000] | after=[2000, 20920, 20920, 25000, 35000, 36000, 37500, 42000]
