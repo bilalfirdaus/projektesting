@@ -1,0 +1,17 @@
+{
+  "success": false,
+  "error": {
+    "code": "VAL_001",
+    "message": "Validation failed",
+    "details": {
+      "timestamp": "2026-12-28T14:56:00.018Z",
+      "hint": "Please check your request data and try again",
+      "context": {
+        "validationErrors": {
+          "subCategoryId": "subCategoryId must be a UUID, subCategoryId must be a string"
+        }
+      }
+    }
+  },
+  "requestId": "2889249f-3f2e-44c1-b1fd-aeafe7cd7ba0"
+}

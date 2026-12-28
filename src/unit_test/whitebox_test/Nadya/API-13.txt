@@ -1,0 +1,14 @@
+{
+  "success": false,
+  "error": {
+    "code": "RES_404",
+    "message": "{\"message\":\"Cannot GET /api/v1/partner/reference/brand\",\"error\":\"Not Found\",\"statusCode\":404}",
+    "details": {
+      "timestamp": "2026-12-28T14:56:00.030Z",
+      "context": {
+        "retryable": false
+      }
+    }
+  },
+  "requestId": "648d1455-3418-4d43-b04a-269d9ccb72c3"
+}
